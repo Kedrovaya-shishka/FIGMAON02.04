@@ -1,0 +1,379 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav{
+    width: 98vw;
+    height: 12%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.product{
+    display: flex;
+    justify-content: space-around;
+}
+.rig{
+    display: flex;
+    justify-content: space-around;
+    width: 65vh;
+}
+.qqq{
+    color: #2A3392;
+}
+.knopka{
+    background-color: #F05670;
+    border: 1px solid #F05670;
+    width: 135px;
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+}
+
+
+.firstsection{
+    background-color: #E0E7F5;
+    width: 100vw;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.first{
+    display: flex;
+    justify-content: center;
+}
+.hhh{
+    color: #644696;
+    font-size: 50px;
+}
+.wer{
+    width: 25vw;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.knopka1{
+    background-color: #F05670;
+    border: 1px solid #F05670;
+    width: 250px;
+    height: 60px;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+}
+
+
+
+.chytka{
+    height: 10vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 98vw;
+}
+.photki{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 98vw;
+    height: 8vh;
+}
+
+
+
+.secondsection{
+    height: 98vh;
+    background-color: #E0E7F5;
+    position: relative;
+}
+.str{
+    width: 98vw;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.start{
+    width: 80vw;
+    display: flex;
+    justify-content: space-around;
+}
+.hhr{
+    color: #644696;
+    font-size: 35px;
+}
+.rrr{
+    font-size: 15px;
+}
+.second{
+    width: 98vw;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.werh{
+    width: 25vw;
+    height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+
+
+.thirdsection{
+    height: 98vh;
+    background-color: #E0E7F5;
+    position: relative;
+}
+.project{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 98vw;
+    height: 30vh;
+    color: #644696;
+}
+.Lenivo{
+    width: 99vw;
+    display: flex;
+    justify-content: center;
+    background-color: #E0E7F5;
+}
+.Lenivosilno{
+    width: 60vw;
+    height: 36vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.yes{
+    width: 315px;
+    height:300px;
+    background-color: white;
+    border-radius: 30px;
+}
+.yes img{
+    position: relative;
+    left: 1vw;
+    top: 2vh;
+}
+.yes p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.yes h1{
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #644696;
+    font-size: 15px;
+}
+.prank{
+    width: 99vw;
+    background-color: #E0E7F5;
+    display: flex;
+    justify-content: center;
+}
+.prrank{
+    width: 60vw;
+    height: 36vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.Cabify{
+    width: 315px;
+    height:300px;
+    background-color: white;
+    border-radius: 30px;
+}
+.Cabify img{
+    position: relative;
+    left: 3vw;
+    top: 2vh;
+}
+.Cabify p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Cabify h1{
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #644696;
+    font-size: 15px;
+}
+.Rubetek{
+    width: 315px;
+    height:300px;
+    background-color: white;
+    border-radius: 30px;
+}
+.Rubetek img{
+    position: relative;
+    left: 3vw;
+    top: 2vh;
+}
+.Rubetek p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Rubetek h1{
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #644696;
+    font-size: 15px;
+}
+.knop{
+    background-color: #E0E7F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15vh;
+}
+.knopka2{
+    width: 13vw;
+    height: 7vh;
+    color: #F05670;
+    background-color: #E0E7F5;
+    border: 2px solid #F05670;
+    border-radius: 23px;
+    font-size: 17px;
+}
+
+
+
+.four{
+    width: 99vw;
+    height: 115vh;
+    display: flex;
+    justify-content: center;
+    background-color: #E0E7F5;
+    align-items: center;
+}
+.fourth{
+    width: 70vw;
+    display: flex;
+    justify-content: space-around;
+}
+.no{
+    width: 17vw;
+    height: 48vh;
+    background-color: white;
+    border-radius: 30px;
+}
+.knopka3{
+    width: 11vw;
+    height: 21vh;
+    border-radius: 110px;
+    background-color: #F05670;
+    border: 1px solid #F05670;
+    position: relative;
+    bottom: 5vh;
+    left: 3vw;
+}
+.zak{
+    width: 11vw;
+    height: 6vh;
+    background-color: #F05670;
+    border: 1px solid #F05670;
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    position: relative;
+    top: 4vh;
+    left: 3vw;
+}
+.asd{
+    width: 17vw;
+    color: #644696;
+    font-size: 30px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dsa{
+    color: #3C3C3C;
+    font-size: 16px;
+    font-weight: 400;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sak{
+    width: 11vw;
+    height: 6vh;
+    background-color: #F05670;
+    border: 1px solid #F05670;
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    position: relative;
+    left: 3vw;
+}
+
+
+.yraaa{
+    width: 99vw;
+    height: 21vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.finish{
+    width: 75vw;
+    display: flex;
+    justify-content: space-around;
+}
+.mmm{
+    color: #644696;
+    font-size: 18px;
+    height: 5vh;
+}
+.grow p{
+    color: #644696;
+    font-size: 18px;
+}
+.cvb{
+    color: #644696;
+    font-size: 18px;
+}
+.zxc{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    bottom: 1vh;
+}
+.zxc p{
+    font-size: 13px;
+}
+.rfc{
+    position: relative;
+    bottom: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
